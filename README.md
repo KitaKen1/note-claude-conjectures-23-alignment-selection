@@ -69,7 +69,7 @@ Kenta Kitamura ([KitaKen1](https://github.com/KitaKen1) on GitHub) prepared this
 
 ## Appendix A. Feedback to Anthropic
 
-*Draft regarding version 1. No submission recorded.*
+*Submitted to Anthropic on 19 December 2026 regarding version 1 (17 December 2026).*
 
 > About Claude Conjectures #23<br>
 > Web report: https://conjectures.claude.com/genome-gazing/23#b-ev-letters<br>
@@ -95,3 +95,5 @@ Kenta Kitamura ([KitaKen1](https://github.com/KitaKen1) on GitHub) prepared this
 
 - **19 December 2026** — Published this note on GitHub ([Wayback Machine snapshot of this repository](https://web.archive.org/web/20261219110835/https://github.com/KitaKen1/note-claude-conjectures-23-alignment-selection)).
 - **19 December 2026** — Archived version 1 of Anthropic’s [Genome Gazing #23](https://conjectures.claude.com/genome-gazing/23) to preserve the description of alignment selection and the reported base-prediction scores in Evidence 1 ([Wayback Machine snapshot of the original report](https://web.archive.org/web/20261219110854/https://conjectures.claude.com/genome-gazing/23)).
+- **19 December 2026** — Published a [short explanation on Medium](https://medium.com/@kitamura.kenta.1988/a-short-note-on-anthropics-claude-conjectures-23-were-test-sites-held-out-before-alignment-8e81e5500051).
+- **19 December 2026** — Submitted [feedback](#appendix-a-feedback-to-anthropic) to Anthropic on [Genome Gazing #23](https://conjectures.claude.com/genome-gazing/23).
