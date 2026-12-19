@@ -71,15 +71,19 @@ Kenta Kitamura ([KitaKen1](https://github.com/KitaKen1) on GitHub) prepared this
 
 *Draft regarding version 1. No submission recorded.*
 
-> About Claude Conjectures #23
-> Web report: https://conjectures.claude.com/genome-gazing/23#b-ev-letters
+> About Claude Conjectures #23<br>
+> Web report: https://conjectures.claude.com/genome-gazing/23#b-ev-letters<br>
 > Technical paper: https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf
 >
-> The technical paper reports 58–70% accuracy for predicting bases (p. 15). The Methods (p. 40) say that alignment selection used all sites, including those later held out. The test sites were held out from fitting the code, but were included when choosing the alignment.
+> The technical paper reports 58–70% accuracy for predicting bases (p. 15). According to the Methods (p. 40), the authors used all sites to select the alignment, then held out test sites when fitting the code.
 >
-> In Evidence 1, the web report mentions 248 candidate alignments for the 67% and 58% results, but does not specify whether the alignment was selected separately within each training split.
+> Evidence 1 of the web report mentions 248 candidate alignments. It is unclear whether the authors selected the alignment separately within each training split.
 >
-> It may be worth clarifying whether test sites entered alignment selection for the 67% and 58% results. Where a single alignment was selected using all sites, reporting a score with test sites excluded from both steps would help readers assess generalization.
+> It may be worth clarifying whether test sites influenced alignment selection for the 67% and 58% results. If so, reporting accuracy on the same splits with test sites excluded from both steps would show how much this choice matters.
+>
+> I’ve posted a more detailed explanation in the repository below.
+>
+> GitHub: https://github.com/KitaKen1/note-claude-conjectures-23-alignment-selection
 
 ## Appendix B. Related work on validation
 
@@ -89,4 +93,5 @@ Kenta Kitamura ([KitaKen1](https://github.com/KitaKen1) on GitHub) prepared this
 
 ## History of this repository
 
-- **19 December 2026** — Prepared this note against version 1 of Genome Gazing #23.
+- **19 December 2026** — Published this note on GitHub ([Wayback Machine snapshot of this repository](https://web.archive.org/web/20261219110835/https://github.com/KitaKen1/note-claude-conjectures-23-alignment-selection)).
+- **19 December 2026** — Archived version 1 of Anthropic’s [Genome Gazing #23](https://conjectures.claude.com/genome-gazing/23) to preserve the description of alignment selection and the reported base-prediction scores in Evidence 1 ([Wayback Machine snapshot of the original report](https://web.archive.org/web/20261219110854/https://conjectures.claude.com/genome-gazing/23)).
